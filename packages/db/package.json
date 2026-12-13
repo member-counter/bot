@@ -35,6 +35,7 @@
     "@prisma/client": "^6.19.2",
     "@t3-oss/env-core": "^0.13.10",
     "mongo-migrate-ts": "^1.6.3",
+    "mongodb": "^7.9.0",
     "tsx": "^4.21.0",
     "zod": "^4.6.6"
   }

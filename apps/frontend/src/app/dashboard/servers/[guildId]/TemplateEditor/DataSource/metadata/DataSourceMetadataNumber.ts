@@ -32,7 +32,7 @@ export const createDataSourceMetadataNumber = (i18n: i18n) =>
         });
       } else {
         return t("display.raw", {
-          number: dataSource.options.number,
+          number: dataSource.options.number ?? "",
           interpolation: { escapeValue: false },
         });
       }

@@ -55,7 +55,7 @@ export function EditTemplate({ value, onChange, disabled }: Props) {
           {t(
             "pages.dashboard.servers.channels.sections.EditTemplate.lastUpdated",
             {
-              lastTemplateUpdateDate,
+              lastTemplateUpdateDate: lastTemplateUpdateDate ?? "",
             },
           )}
         </span>

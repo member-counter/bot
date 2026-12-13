@@ -24,5 +24,5 @@ export function useNavigate(): BlockingNavigateFunction {
       }
     },
     [routerNavigate, showPrompt],
-  ) as BlockingNavigateFunction;
+  );
 }

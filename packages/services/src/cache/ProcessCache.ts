@@ -133,7 +133,7 @@ export class ProcessCache<V> {
     },
   ) {
     const set = caches.get(options.name) ?? new Set();
-    set.add(this as ProcessCache<unknown>);
+    set.add(this);
     caches.set(options.name, set);
   }
 

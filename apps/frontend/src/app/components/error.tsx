@@ -32,7 +32,7 @@ export default function ErrorPage({ error }: { error: Error }) {
     const tKey = errorMessages[error.message];
     // eslint-disable-next-line @typescript-eslint/ban-ts-comment
     //@ts-ignore
-    // eslint-disable-next-line @typescript-eslint/no-unsafe-assignment, @typescript-eslint/no-unsafe-argument
+    // eslint-disable-next-line @typescript-eslint/no-unsafe-assignment
     message = t(tKey);
   }
 

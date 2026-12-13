@@ -190,7 +190,7 @@ export const setupCommand = new Command({
           `interaction.commands.setup.status.${TemplateStatusTKey[templateStatus]}`,
           {
             ICON: TemplateStatusEmojis[templateStatus],
-            NAME: requestedTemplateCollection.templates[index]?.name,
+            NAME: requestedTemplateCollection.templates[index]?.name ?? "",
           },
         );
         content += "\n";

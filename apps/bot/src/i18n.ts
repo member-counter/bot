@@ -46,10 +46,14 @@ export const DEFAULT_LANGUAGE: Locale = Locale.EnglishUS;
 export const NAMESPACES: (keyof Resources)[] = ["main"];
 
 export async function initI18n({ locale }: InitI18NOptions) {
+  // Use the default language for an unsupported locale.
+  // i18next 25 and later select a similar language, for example zh-CN for zh-TW.
+  const lng = AVAILABLE_LANGUAGES.includes(locale) ? locale : DEFAULT_LANGUAGE;
+
   const i18nextInstance = createInstance({
-    lng: locale,
+    lng,
     supportedLngs: AVAILABLE_LANGUAGES,
-    fallbackLng: [locale, DEFAULT_LANGUAGE],
+    fallbackLng: [lng, DEFAULT_LANGUAGE],
     defaultNS: "main",
     ns: NAMESPACES,
     resources: {

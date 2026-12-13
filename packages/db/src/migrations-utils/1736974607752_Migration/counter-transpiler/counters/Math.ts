@@ -30,7 +30,7 @@ const Math: ConvertCounter = {
       Object.entries(opAliases).find(([_, aliases]) =>
         aliases.includes(aliasUsed),
       )?.[0],
-    ) as unknown as MathDataSourceOperation;
+    );
 
     return {
       id: DataSourceId.MATH,

@@ -41,7 +41,7 @@ async function getI18n(lng: (typeof languages)[number]) {
     resources: { [lng]: { main } },
     interpolation: { escapeValue: false },
     react: { useSuspense: false },
-    initImmediate: false,
+    initAsync: false,
   });
 
   i18nCache.set(lng, instance);

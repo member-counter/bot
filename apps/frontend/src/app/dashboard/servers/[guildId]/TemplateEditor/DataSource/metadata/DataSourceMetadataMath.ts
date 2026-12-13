@@ -44,7 +44,7 @@ export const createDataSourceMetadataMath = (i18n: i18n) =>
       }
 
       return t("display.syntax", {
-        numbers: numbersJoined,
+        numbers: numbersJoined ?? "",
         operationType: t(
           `display.operationType.${MathOpTKey[dataSource.options.operation]}`,
         ),
