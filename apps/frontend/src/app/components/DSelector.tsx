@@ -1,4 +1,4 @@
-import React from "react";
+import type React from "react";
 
 import { cn } from "@mc/ui";
 import { Separator } from "@mc/ui/separator";
